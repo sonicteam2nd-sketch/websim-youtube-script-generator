@@ -12,4 +12,3 @@ export const imageGen = async (options) => {
     console.log("Called imageGen with: ", options);
     return { url: "placeholder_image_url.jpg" };
 }
-

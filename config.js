@@ -4,4 +4,3 @@ export const youtuberPersonalities = {
   "Pewdiepie": "Make references to memes, act sarcastic, and include audience interaction.",
   "DanTDM": "Act family-friendly, enthusiastic, and make references to Minecraft and other games popular with children."
 };
-
