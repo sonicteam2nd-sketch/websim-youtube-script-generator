@@ -25,7 +25,7 @@ async function generateScript() {
           content: fullPrompt,
         },
       ],
-      // set the response format to text.
+      max_tokens: 2048, // Increase max_tokens for longer scripts
     });
 
     const script = completion.content;
