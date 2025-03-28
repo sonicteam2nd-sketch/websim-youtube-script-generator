@@ -17,7 +17,7 @@ async function generateScript() {
 
   try {
     const personality = youtuberPersonalities[youtuber] || `Act like ${youtuber}`;
-    const fullPrompt = `Write a YouTube video script in the style of ${youtuber}. ${personality}. The script should be based on the following prompt: ${prompt}`;
+    const fullPrompt = `Write a YouTube video script in the style of ${youtuber}. ${personality}. The script should be based on the following prompt, and should be about a gameplay video: ${prompt}`;
 
     const completion = await llm.chat.completions.create({
       messages: [
@@ -36,4 +36,3 @@ async function generateScript() {
     scriptOutput.textContent = "An error occurred while generating the script. Please try again.";
   }
 }
-
