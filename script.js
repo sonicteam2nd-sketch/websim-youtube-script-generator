@@ -26,6 +26,7 @@ async function generateScript() {
           content: fullPrompt,
         },
       ],
+      // set the response format to text.
     });
 
     const script = completion.content;
