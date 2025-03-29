@@ -29,6 +29,7 @@ async function generateScript() {
   const youtuber = document.getElementById('youtuber-select').value;
   const prompt = document.getElementById('script-prompt').value;
   const scriptOutput = document.getElementById('script-output');
+  const videoType = document.getElementById('video-type-select').value;
 
   if (!prompt) {
     scriptOutput.textContent = "Please enter a script prompt.";
@@ -39,9 +40,18 @@ async function generateScript() {
 
   try {
     const personality = youtuberPersonalities[youtuber] || `Act like ${youtuber}`;
-    const videoType = document.getElementById('video-type-select').value;
     const greeting = youtuberGreetings[youtuber] || `Hello, this is ${youtuber},`;
-    const fullPrompt = `Write a very long YouTube video script, starting with the youtuber's usual greeting, in the style of ${youtuber}. ${personality}. The script should be based on the following prompt and should include relevant gameplay events to make it more interesting and engaging (for example, jumpscares if it's a horror game, rage if it's a rage game, funny moments if it's a comedy game, etc.): ${prompt}. The script should be about a gameplay video.`;
+    let fullPrompt = `Write a very long YouTube video script, starting with the youtuber's usual greeting, in the style of ${youtuber}. ${personality}. The script should be based on the following prompt: ${prompt}.`;
+
+    if (videoType === 'gameplay') {
+      fullPrompt += " The script should be about a gameplay video and should include relevant gameplay events to make it more interesting and engaging (for example, jumpscares if it's a horror game, rage if it's a rage game, funny moments if it's a comedy game, etc.).";
+    } else if (videoType === 'review') {
+      fullPrompt += " The script should be a review video, providing detailed analysis and opinions about the subject matter.";
+    } else if (videoType === 'tutorial') {
+      fullPrompt += " The script should be a tutorial video, providing clear step-by-step instructions and explanations.";
+    } else if (videoType === 'vlog') {
+      fullPrompt += " The script should be a vlog, documenting personal experiences, thoughts, and activities.";
+    }
 
     const completion = await websim.chat.completions.create({
       messages: [
