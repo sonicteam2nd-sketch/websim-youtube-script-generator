@@ -57,6 +57,8 @@ async function generateScript() {
       fullPrompt += " The script should be a reaction video, expressing genuine reactions and commentary to a particular subject matter.";
     } else if (videoType === 'podcast') {
       fullPrompt += " The script should be a podcast episode, including conversational dialogue, discussions, and engaging storytelling.";
+    } else if (videoType === 'apology') {
+      fullPrompt += " The script should be an apology video, expressing remorse and taking responsibility for past actions.";
     }
 
     const completion = await websim.chat.completions.create({
