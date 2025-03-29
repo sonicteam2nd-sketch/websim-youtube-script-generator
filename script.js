@@ -2,6 +2,17 @@ import { youtuberPersonalities } from './config.js';
 
 document.getElementById('generate-button').addEventListener('click', generateScript);
 
+const youtuberGreetings = {
+  "Markiplier": "Hello everybody, my name is Markiplier!",
+  "Jacksepticeye": "Top of the mornin' to ya laddies! My name is Jacksepticeye!",
+  "Pewdiepie": "What's up, bros! My name is PewDiePie!",
+  "DanTDM": "Hey everyone! DanTDM here!",
+  "CallMeKevin": "Hello, it is I, Kevin. Or Dear Leader, if you prefer.",
+  "Dream": "Hey guys, it's Dream here.",
+  "Valkyrae": "Hey everyone! Welcome to the stream, I'm Valkyrae!",
+  "Corpse Husband": "Hey, it's Corpse."
+};
+
 async function generateScript() {
   const youtuber = document.getElementById('youtuber-select').value;
   const prompt = document.getElementById('script-prompt').value;
@@ -16,7 +27,8 @@ async function generateScript() {
 
   try {
     const personality = youtuberPersonalities[youtuber] || `Act like ${youtuber}`;
-    const fullPrompt = `Write a very long YouTube video script in the style of ${youtuber}. ${personality}. The script should be based on the following prompt and should include relevant gameplay events to make it more interesting and engaging (for example, jumpscares if it's a horror game, rage if it's a rage game, funny moments if it's a comedy game, etc.): ${prompt}. The script should be about a gameplay video.`;
+    const greeting = youtuberGreetings[youtuber] || `Hello, this is ${youtuber}.`;
+    const fullPrompt = `Write a very long YouTube video script, starting with the youtuber's usual greeting, in the style of ${youtuber}. ${personality}. The script should be based on the following prompt and should include relevant gameplay events to make it more interesting and engaging (for example, jumpscares if it's a horror game, rage if it's a rage game, funny moments if it's a comedy game, etc.): ${prompt}. The script should be about a gameplay video.`;
 
     const completion = await websim.chat.completions.create({
       messages: [
