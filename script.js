@@ -51,6 +51,12 @@ async function generateScript() {
       fullPrompt += " The script should be a tutorial video, providing clear step-by-step instructions and explanations.";
     } else if (videoType === 'vlog') {
       fullPrompt += " The script should be a vlog, documenting personal experiences, thoughts, and activities.";
+    } else if (videoType === 'comedy-sketch') {
+      fullPrompt += " The script should be a comedy sketch, including jokes, humorous situations, and comedic timing.";
+    } else if (videoType === 'reaction') {
+      fullPrompt += " The script should be a reaction video, expressing genuine reactions and commentary to a particular subject matter.";
+    } else if (videoType === 'podcast') {
+      fullPrompt += " The script should be a podcast episode, including conversational dialogue, discussions, and engaging storytelling.";
     }
 
     const completion = await websim.chat.completions.create({
