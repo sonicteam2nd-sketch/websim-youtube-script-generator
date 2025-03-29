@@ -10,7 +10,19 @@ const youtuberGreetings = {
   "CallMeKevin": "Hello, it is I, Kevin. Or Dear Leader, if you prefer.",
   "Dream": "Hey guys, it's Dream here.",
   "Valkyrae": "Hey everyone! Welcome to the stream, I'm Valkyrae!",
-  "Corpse Husband": "Hey, it's Corpse."
+  "Corpse Husband": "Hey, it's Corpse.",
+  "Technoblade": "Technoblade never dies!",
+  "MrBeast": "What's up guys, it's MrBeast!",
+  "Ninja": "Alright guys, Ninja here!",
+  "Shroud": "Hey guys, Shroud here.",
+  "Sykkuno": "H-hello, everyone!",
+  "Ludwig": "What's going on, chat?",
+  "Pokimane": "Hey guys! Welcome back to the stream!",
+  "xQc": "WHAT'S GOING ON DUDES!?",
+  "TimTheTatman": "TimTheTatman is live, baby!",
+  "DrDisrespect": "It's the two-time, back-to-back 1993-94 Blockbuster Video Game Champion!",
+  "LilyPichu": "Hiii, LilyPichu here!",
+  "Michael Reeves": "Hey guys, what's up."
 };
 
 async function generateScript() {
