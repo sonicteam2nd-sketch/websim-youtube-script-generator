@@ -32,7 +32,8 @@ const youtuberGreetings = {
   "Myth": "What's up guys, Myth here.",
   "NICKMERCS": "What's going on, NICKMERCS here!",
   "CourageJD": "Hey what's up guys, CourageJD here!",
-  "HasanAbi": "What's up everyone, HasanAbi here."
+  "HasanAbi": "What's up everyone, HasanAbi here.",
+  "ELEVENZ": "Hey what's up guys, ELEVENZ here!"
 };
 
 async function generateScript() {
