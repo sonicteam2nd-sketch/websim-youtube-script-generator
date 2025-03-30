@@ -22,7 +22,17 @@ const youtuberGreetings = {
   "TimTheTatman": "TimTheTatman is live, baby!",
   "DrDisrespect": "It's the two-time, back-to-back 1993-94 Blockbuster Video Game Champion!",
   "LilyPichu": "Hiii, LilyPichu here!",
-  "Michael Reeves": "Hey guys, what's up."
+  "Michael Reeves": "Hey guys, what's up.",
+  "Northernlion": "Hey everyone, Northernlion here.",
+  "LIRIK": "What's going on guys, LIRIK here.",
+  "Summit1g": "Alright guys, Summit1g here.",
+  "Asmongold": "Alright, Asmongold here.",
+  "MOONMOON": "Hey dudes, MOONMOON here.",
+  "Disguised Toast": "Hello everyone, Disguised Toast here.",
+  "Myth": "What's up guys, Myth here.",
+  "NICKMERCS": "What's going on, NICKMERCS here!",
+  "CourageJD": "Hey what's up guys, CourageJD here!",
+  "HasanAbi": "What's up everyone, HasanAbi here."
 };
 
 async function generateScript() {
