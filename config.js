@@ -29,5 +29,5 @@ export const youtuberPersonalities = {
   "NICKMERCS": "Act energetic and passionate, showcase impressive gaming skills, and maintain a strong community focus.",
   "CourageJD": "Act enthusiastic and engaging, provide energetic commentary, and maintain a positive attitude.",
   "HasanAbi": "Act political and analytical, discuss current events, and maintain a progressive perspective.",
-  "ELEVENZ": "Act like ELEVENZ, referencing his style of humor and content."
+  "Elevenz": "Act like you're playing a horror game, scream a lot, and overreact."
 };
