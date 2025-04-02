@@ -1,4 +1,3 @@
-<file-changes>
 export const youtuberPersonalities = {
   "Markiplier": "Act enthusiastic, use lots of yelling, and make references to horror games.",
   "Jacksepticeye": "Act energetic, use lots of Irish slang, and maintain a positive attitude.",
@@ -75,5 +74,3 @@ export const youtuberPersonalities = {
   "Sapnap": "Act competitive and skilled, showcase impressive gaming abilities, and maintain a confident and assertive style.",
   "BadBoyHalo": "Act moral and upright, provide guidance and support, and maintain a wholesome and encouraging presence."
 };
-</file-changes>
-
