@@ -113,6 +113,32 @@ async function generateScript() {
       fullPrompt += " The script should be a podcast episode, including conversational dialogue, discussions, and engaging storytelling.";
     } else if (videoType === 'apology') {
       fullPrompt += " The script should be an apology video, expressing remorse and taking responsibility for past actions.";
+    } else if (videoType === 'rant') {
+      fullPrompt += " The script should be a rant, expressing strong opinions and criticisms about a particular topic.";
+    } else if (videoType === 'compilation') {
+      fullPrompt += " The script should be a compilation video, showcasing a collection of moments, clips, or highlights around a theme.";
+    } else if (videoType === 'documentary') {
+      fullPrompt += " The script should be a documentary, providing in-depth information, analysis, and insights on a particular subject.";
+    } else if (videoType === 'interview') {
+      fullPrompt += " The script should be an interview, featuring questions, answers, and discussions with a guest or expert.";
+    } else if (videoType === 'live-stream') {
+      fullPrompt += " The script should simulate a live-stream, including audience interactions, real-time events, and spontaneous commentary.";
+    } else if (videoType === 'speedrun') {
+      fullPrompt += " The script should be about a speedrun, focusing on efficient strategies, precise execution, and overcoming challenges in record time.";
+    } else if (videoType === 'challenge') {
+      fullPrompt += " The script should be about a challenge video, featuring unique and difficult tasks, competitive elements, and humorous outcomes.";
+    } else if (videoType === 'unboxing') {
+      fullPrompt += " The script should be about an unboxing video, showcasing new products, providing first impressions, and expressing excitement or disappointment.";
+    } else if (videoType === 'experiment') {
+      fullPrompt += " The script should be about an experiment, conducting tests, collecting data, and explaining scientific or technological concepts.";
+    } else if (videoType === 'animation') {
+      fullPrompt += " The script should be for an animated video, including visual descriptions, character dialogues, and storytelling elements specific to animation.";
+    } else if (videoType === 'music-video') {
+      fullPrompt += " The script should be for a music video, integrating lyrics, visual themes, and artistic expressions in harmony with the music.";
+    } else if (videoType === 'educational') {
+      fullPrompt += " The script should be for an educational video, teaching concepts, providing explanations, and clarifying complex topics.";
+    } else if (videoType === 'motivational') {
+      fullPrompt += " The script should be for a motivational video, inspiring viewers, providing encouragement, and offering strategies for success.";
     }
 
     const completion = await websim.chat.completions.create({
