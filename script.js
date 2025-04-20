@@ -76,7 +76,13 @@ const youtuberGreetings = {
   "Ph1LzA": "G'day, Philza Minecraft here.",
   "GeorgeNotFound": "Hi, GeorgeNotFound here.",
   "Sapnap": "Hey, it's Sapnap.",
-  "BadBoyHalo": "Hello everyone, BadBoyHalo here!"
+  "BadBoyHalo": "Hello everyone, BadBoyHalo here!",
+  "Quackity": "WHAT'S UP, IT'S QUACKITY!",
+  "jackmanifoldTV": "Ello, Jack Manifold here!",
+  "aimsey": "Hi besties, it's Aimsey!",
+  "booredatwork": "Hello, Booredatwork here.",
+  "IShowSpeed": "ARE YOU SERIOUS RIGHT NOW?!",
+  "CaseOh": "Hey guys, CaseOh here!",
 };
 
 async function generateScript() {
