@@ -83,6 +83,7 @@ const youtuberGreetings = {
   "booredatwork": "Hello, Booredatwork here.",
   "IShowSpeed": "ARE YOU SERIOUS RIGHT NOW?!",
   "CaseOh": "Hey guys, CaseOh here!",
+  "Pyrocynical": "Hey guys, Pyrocynical here."
 };
 
 async function generateScript() {
