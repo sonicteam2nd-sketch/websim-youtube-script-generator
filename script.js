@@ -146,6 +146,94 @@ async function generateScript() {
       fullPrompt += " The script should be for an educational video, teaching concepts, providing explanations, and clarifying complex topics.";
     } else if (videoType === 'motivational') {
       fullPrompt += " The script should be for a motivational video, inspiring viewers, providing encouragement, and offering strategies for success.";
+    } else if (videoType === 'mukbang') {
+      fullPrompt += " The script should be a mukbang video, featuring eating large amounts of food while interacting with the audience.";
+    } else if (videoType === 'storytime') {
+      fullPrompt += " The script should be a storytime video, recounting a personal anecdote or interesting event in an engaging way.";
+    } else if (videoType === 'q-a') {
+      fullPrompt += " The script should be a Q&A video, answering questions submitted by the audience.";
+    } else if (videoType === 'collaboration') {
+      fullPrompt += " The script should be for a collaboration video with another creator, involving shared activities, discussions, or challenges.";
+    } else if (videoType === 'parody') {
+      fullPrompt += " The script should be a parody, imitating and satirizing a popular video, trend, or genre for comedic effect.";
+    } else if (videoType === 'haul') {
+      fullPrompt += " The script should be a haul video, showcasing recent purchases (like clothes, makeup, collectibles, etc.) and giving initial impressions.";
+    } else if (videoType === 'transformation') {
+      fullPrompt += " The script should be a transformation video, showing a process of change, like a makeup transformation, room makeover, or physical fitness journey.";
+    } else if (videoType === 'day-in-life') {
+      fullPrompt += " The script should be a 'Day in the Life' vlog, detailing typical daily activities and experiences.";
+    } else if (videoType === 'travel') {
+      fullPrompt += " The script should be a travel video, describing destinations, experiences, and providing tips for viewers.";
+    } else if (videoType === 'cooking') {
+      fullPrompt += " The script should be a cooking or recipe video, providing instructions and commentary while preparing food.";
+    } else if (videoType === 'fitness') {
+      fullPrompt += " The script should be a fitness or workout video, demonstrating exercises, routines, and offering health tips.";
+    } else if (videoType === 'gaming-news') {
+      fullPrompt += " The script should be a gaming news video, discussing recent announcements, updates, and events in the gaming world.";
+    } else if (videoType === 'tech-review') {
+      fullPrompt += " The script should be a tech review video, evaluating and discussing electronic devices, software, or gadgets.";
+    } else if (videoType === 'fashion-beauty') {
+      fullPrompt += " The script should be a fashion or beauty video, offering style advice, makeup tutorials, product reviews, or showcasing outfits.";
+    } else if (videoType === 'art-drawing') {
+      fullPrompt += " The script should be an art or drawing video, demonstrating artistic techniques, creating artwork, or discussing art concepts.";
+    } else if (videoType === 'science-explainer') {
+      fullPrompt += " The script should be a science explainer video, breaking down complex scientific topics into understandable terms.";
+    } else if (videoType === 'history-lesson') {
+      fullPrompt += " The script should be a history lesson video, discussing historical events, figures, or periods.";
+    } else if (videoType === 'book-review') {
+      fullPrompt += " The script should be a book review video, summarizing, analyzing, and giving opinions on a book.";
+    } else if (videoType === 'film-analysis') {
+      fullPrompt += " The script should be a film analysis video, critically reviewing, interpreting, and discussing a movie or TV show.";
+    } else if (videoType === 'music-performance') {
+      fullPrompt += " The script should be a music performance video, showcasing playing an instrument, singing, or performing a musical piece.";
+    } else if (videoType === 'dance-choreography') {
+      fullPrompt += " The script should be a dance choreography video, demonstrating dance moves and sequences.";
+    } else if (videoType === 'prank') {
+      fullPrompt += " The script should be a prank video, detailing a harmless trick or joke played on someone, focusing on reactions.";
+    } else if (videoType === 'myth-busting') {
+      fullPrompt += " The script should be a myth busting video, testing common beliefs or claims to determine if they are true.";
+    } else if (videoType === 'diy-crafts') {
+      fullPrompt += " The script should be a DIY or crafts video, providing step-by-step instructions for creating something.";
+    } else if (videoType === 'coding-programming') {
+      fullPrompt += " The script should be a coding or programming tutorial, explaining concepts and demonstrating how to write code.";
+    } else if (videoType === 'finance-investing') {
+      fullPrompt += " The script should be a finance or investing video, providing information and advice on managing money or investments.";
+    } else if (videoType === 'language-learning') {
+      fullPrompt += " The script should be a language learning video, teaching vocabulary, grammar, or conversational skills in a new language.";
+    } else if (videoType === 'philosophy') {
+      fullPrompt += " The script should be a philosophy video, discussing philosophical concepts, thinkers, or questions.";
+    } else if (videoType === 'psychology') {
+      fullPrompt += " The script should be a psychology video, explaining psychological principles, studies, or behaviors.";
+    } else if (videoType === 'political-commentary') {
+      fullPrompt += " The script should be a political commentary video, discussing current political events, issues, and opinions.";
+    } else if (videoType === 'news-recap') {
+      fullPrompt += " The script should be a news recap video, summarizing recent news headlines and stories.";
+    } else if (videoType === 'environmental-advocacy') {
+      fullPrompt += " The script should be an environmental advocacy video, raising awareness about environmental issues and suggesting solutions.";
+    } else if (videoType === 'animal-care') {
+      fullPrompt += " The script should be an animal care or pets video, providing tips, demonstrating care routines, or showcasing pets.";
+    } else if (videoType === 'gardening-farming') {
+      fullPrompt += " The script should be a gardening or farming video, offering tips, demonstrating techniques, or documenting growth.";
+    } else if (videoType === 'car-review') {
+      fullPrompt += " The script should be a car review or detailing video, evaluating vehicles, showcasing features, or demonstrating cleaning and maintenance.";
+    } else if (videoType === 'urban-exploration') {
+      fullPrompt += " The script should be an urban exploration video, documenting visits to abandoned or less-visited places.";
+    } else if (videoType === 'paranormal-investigation') {
+      fullPrompt += " The script should be a paranormal investigation video, exploring locations believed to be haunted or supernatural.";
+    } else if (videoType === 'true-crime') {
+      fullPrompt += " The script should be a true crime analysis video, recounting and discussing details of real criminal cases.";
+    } else if (videoType === 'voice-acting') {
+      fullPrompt += " The script should be a voice acting or impressions video, demonstrating vocal skills, performing characters, or doing impressions.";
+    } else if (videoType === 'acting-skit') {
+      fullPrompt += " The script should be an acting skit or short film, featuring scripted dialogue and scenes.";
+    } else if (videoType === 'photography-tips') {
+      fullPrompt += " The script should be a photography tips video, offering advice and tutorials on taking better photos.";
+    } else if (videoType === 'videography-editing') {
+      fullPrompt += " The script should be a videography or editing tutorial, explaining how to film and edit videos.";
+    } else if (videoType === 'stream-highlights') {
+      fullPrompt += " The script should be a stream highlights compilation, showcasing the best moments from live streams.";
+    } else if (videoType === 'best-of-compilation') {
+      fullPrompt += " The script should be a 'Best Of' compilation video, featuring a collection of memorable moments, often across different videos or streams.";
     }
 
     const completion = await websim.chat.completions.create({
@@ -155,7 +243,7 @@ async function generateScript() {
           content: fullPrompt,
         },
       ],
-      max_tokens: 2048, // Increase max_tokens for longer scripts
+      max_tokens: 4096,
     });
 
     const script = completion.content;
